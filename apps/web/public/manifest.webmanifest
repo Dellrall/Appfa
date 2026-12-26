@@ -1,0 +1,10 @@
+{
+  "name": "Appfa — Facial Memory Second Brain",
+  "short_name": "Appfa",
+  "description": "Private, 100% on-device second brain for remembering names, faces, and encounters across phone and smart glasses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "orientation": "portrait"
+}

@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Appfa",
+    "slug": "appfa",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.appfa.secondbrain",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Appfa uses the camera and TrueDepth/LiDAR sensors strictly on-device to recognize faces in your private vault.",
+        "NSBluetoothAlwaysUsageDescription": "Appfa connects to paired smart glasses (Even Realities G1, Brilliant Labs Frame, or ESP32-S3 IR glasses) over BLE to display subtle name reminders.",
+        "NSBluetoothPeripheralUsageDescription": "Appfa communicates with your smart glasses over Bluetooth Low Energy."
+      }
+    },
+    "android": {
+      "package": "com.appfa.secondbrain",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Appfa to use the camera for on-device face recognition."
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}

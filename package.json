@@ -1,0 +1,20 @@
+{
+  "name": "appfa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first facial memory second brain for mobile, iOS TrueDepth/LiDAR, and smart glasses",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@appfa/web run dev",
+    "mobile:start": "npm --workspace=@appfa/mobile run start",
+    "mobile:ios": "npm --workspace=@appfa/mobile run ios",
+    "mobile:android": "npm --workspace=@appfa/mobile run android",
+    "build": "npm --workspace=@appfa/core run build && npm --workspace=@appfa/web run build",
+    "test": "npm --workspace=@appfa/core run test",
+    "typecheck": "npm --workspace=@appfa/core run typecheck && npm --workspace=@appfa/web run typecheck && npm --workspace=@appfa/mobile run typecheck",
+    "prepare-models": "npm --workspace=@appfa/web run copy-models"
+  }
+}
